@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Student Registration Form</title></head>
+<body>
+  <h1>Student Registration Form</h1>
+  <form action="#" method="post">
+    <p><label for="name">Full name:</label><br><input id="name" name="name" type="text" required></p>
+    <p><label for="email">Email address:</label><br><input id="email" name="email" type="email" required></p>
+    <p><label for="phone">Phone number:</label><br><input id="phone" name="phone" type="tel" required></p>
+    <p><label for="dob">Date of birth:</label><br><input id="dob" name="dob" type="date" required></p>
+    <fieldset><legend>Gender</legend><label><input name="gender" type="radio" value="female" required> Female</label><label><input name="gender" type="radio" value="male"> Male</label><label><input name="gender" type="radio" value="other"> Other</label></fieldset>
+    <p><label for="course">Course:</label><br><select id="course" name="course" required><option value="">Select a course</option><option>BCA</option><option>BSc Computer Science</option><option>BTech</option><option>BA</option></select></p>
+    <button type="submit">Register</button>
+  </form>
+  <h2>Registered Students</h2>
+  <table border="1"><thead><tr><th>Name</th><th>Roll Number</th><th>Course</th></tr></thead><tbody><tr><td>Aarav Sharma</td><td>101</td><td>BCA</td></tr><tr><td>Priya Singh</td><td>102</td><td>BSc Computer Science</td></tr><tr><td>Rohan Verma</td><td>103</td><td>BTech</td></tr></tbody></table>
+</body>
+</html>
